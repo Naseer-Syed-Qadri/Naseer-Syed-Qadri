@@ -1,114 +1,163 @@
-# 👋 Hey there, Digital Detective 🕵️‍♂️!  I'm Naseer Syed Qadri ⚡📊
-
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=6C47FF&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Data+Analyst+%F0%9F%93%8A;Insights+Explorer+%F0%9F%94%8D;Visualization+Artist+%F0%9F%8E%A8;Problem+Solver+%F0%9F%A7%A9)
 
-</div>
+# Hi, I'm Naseer Syed Qadri 👋
 
-<div align="center">
-  
-### 📊 Data Analyst | 🔍 Insights Explorer | 📈 Visualization Specialist
+### SEO Consultant · Web Developer · Co-founder of Plan and Pulse
 
-![Profile Views](https://komarev.com/ghpvc/?username=nasdevfe&label=Profile%20Views&color=0e75b6&style=flat)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1800&amp;color=2563EB&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Where+Search+Meets+Code;Building+Search-Friendly+Websites;Creator+of+SEO+Tools+Directory;Open+to+SEO+Projects+and+Collaborations" alt="Where Search Meets Code — Building Search-Friendly Websites" />
+
+[![Plan and Pulse](https://img.shields.io/badge/Plan%20and%20Pulse-Website-1D3DBA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://planandpulse.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naseersyedqadri/)
+[![X](https://img.shields.io/badge/X-%40NaseerRanks-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NaseerRanks)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snpq96@gmail.com)
 
 </div>
 
 ---
 
-### 🎯 Current Focus
+## 👨‍💻 About Me
 
-- 🔭 Building a comprehensive **Data Analytics Portfolio**.
-- 🌱 Mastering **Advanced SQL** concepts and techniques.
-- 🤝 Seeking collaborations on **Power BI Projects**.
-- 💼 Actively pursuing my first role as a **Data Analyst**.
+I'm an independent **SEO Consultant, Web Developer, and Co-founder of [Plan and Pulse](https://planandpulse.com/)**, based in India. I work at the intersection of search engine optimization, web development, analytics, and digital strategy.
 
-### 💡 Expertise
+My focus is on building websites that are not only visually appealing, but also discoverable, accessible, and structured around the needs of users and search engines. I apply what I learn through hands-on projects, including my independent platform, **[SEO Tools Directory](https://seotoolsdirectory.in/)**.
 
-- 📊 **Data Analysis**: Excel, Power BI, SQL.
-- 🐍 **Programming**: Python.
-- 📈 **Visualization**: Data Modeling, Storytelling.
-- 🎨 **Web Development**: HTML, CSS, JavaScript.
-- 🔄 **Version Control**: Git, Github, Azure.
+- **SEO:** Keyword Research, Search Intent, On-Page SEO, Local SEO, and Technical SEO fundamentals.
+- **Web Development:** Search-friendly websites using Astro, Tailwind CSS, HTML, CSS, JavaScript, and WordPress.
+- **Search Analytics:** Google Search Console, GA4, and data-driven optimization.
+- **AI & Automation:** Exploring practical applications of AI, LLMs, and automation in SEO workflows.
+- **Collaborations:** Open to SEO projects, freelance work, junior SEO opportunities, and professional collaborations.
 
-### 📫 Let's Connect!
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syednaseerudindataanalyst/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Analytical96342)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syednaseerq)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snpq96@gmail.com)
+## 🚀 Featured Projects
 
-### 🛠️ Tech Stack
+A selection of my independent websites, agency work, and self-initiated portfolio projects. Concept projects are labeled separately from commercial work.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 SEO Tools Directory</h3>
+      <p><strong>Independent SEO Platform · Flagship Project</strong></p>
+      <p>A directory of SEO tools and resources for digital marketers, website owners, and SEO practitioners. I use it to develop practical experience in site architecture, keyword mapping, on-page optimization, internal linking, and search performance analysis.</p>
+      <p><code>Astro</code> <code>Tailwind CSS</code> <code>SEO</code></p>
+      <p><a href="https://seotoolsdirectory.in/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit SEO Tools Directory" /></a> <a href="https://github.com/Naseer-Syed-Qadri/seo-tools-directory">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Plan and Pulse</h3>
+      <p><strong>Digital Services Agency · Co-founder</strong></p>
+      <p>Our digital services website, showcasing SEO, website design and development, social media management, and creative services. It brings together our service offerings, portfolio, and professional identity.</p>
+      <p><code>Web Development</code> <code>SEO</code> <code>Digital Strategy</code></p>
+      <p><a href="https://planandpulse.com/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Plan and Pulse" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏡 Carolina Crest</h3>
+      <p><strong>Website Portfolio Project</strong></p>
+      <p>A website project showcasing my approach to modern web design, responsive layouts, clear content organization, and search-friendly website structure.</p>
+      <p><code>Web Design</code> <code>Responsive Design</code> <code>On-Page SEO</code></p>
+      <p><a href="https://carolinacrest.planandpulse.com/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Carolina Crest" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>❄️ Prime Breeze HVAC</h3>
+      <p><strong>HVAC Website Portfolio Project</strong></p>
+      <p>A service-business website project focused on HVAC, with an emphasis on service-page structure, local search considerations, mobile-friendly presentation, and clear calls to action.</p>
+      <p><code>Local SEO</code> <code>Service Pages</code> <code>Web Development</code></p>
+      <p><a href="https://primebreeze.planandpulse.com/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Prime Breeze HVAC" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦷 Luma Dental Studio</h3>
+      <p><strong>Dental Website · Concept Project</strong></p>
+      <p>A self-initiated dental website concept exploring healthcare website design, local-service content, patient-friendly navigation, and conversion-focused presentation.</p>
+      <p><code>Local SEO</code> <code>Healthcare Web Design</code> <code>UX</code></p>
+      <p><a href="https://luma.planandpulse.com/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Luma Dental Studio" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Alkurah</h3>
+      <p><strong>Prediction Market Landing Page · Concept Project</strong></p>
+      <p>A self-initiated prediction-market website concept exploring product positioning, modern landing-page design, responsive interfaces, and search-friendly page structure.</p>
+      <p><code>Astro</code> <code>Landing Page</code> <code>Web Design</code></p>
+      <p><a href="https://alkurah.planandpulse.com/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Alkurah" /></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎯 SEO Skills & Professional Focus
+
+| Area | Practical Focus |
+| :--- | :--- |
+| **Keyword Research** | Search intent, keyword discovery, and keyword-to-page mapping |
+| **On-Page SEO** | Page titles, meta descriptions, headings, content structure, and internal links |
+| **Technical SEO** | Basic crawlability, indexability, sitemaps, robots.txt, canonicals, and website audits |
+| **Local SEO** | Service pages, location-focused content, and Google Business Profile optimization |
+| **Search Analytics** | Search performance analysis, opportunity identification, and reporting |
+| **AI & SEO** | Exploring AI-assisted research, automation, and emerging search experiences |
+
+## 🛠️ Tools & Technologies
+
+### SEO & Analytics
+
+![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-4285F4?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-4D7C0F?style=flat-square)
+![Ahrefs](https://img.shields.io/badge/Ahrefs-EA580C?style=flat-square)
+![Google Business Profile](https://img.shields.io/badge/Google%20Business%20Profile-15803D?style=flat-square&logo=googlemaps&logoColor=white)
+
+### Web Development
+
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### Data Analytics Background
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+
+---
+
+## 📈 What I'm Working On
+
+- Expanding SEO Tools Directory with useful resources and practical SEO utilities.
+- Improving website content, search visibility, internal linking, and technical foundations through ongoing testing.
+- Growing Plan and Pulse and building a portfolio of search-friendly websites.
+- Developing stronger technical SEO, local SEO, and reporting skills.
+- Exploring AI-assisted SEO workflows and the changing search landscape.
+
+## 🧠 My Professional Background
+
+My earlier work and projects in data analytics, dashboards, and process automation continue to shape the way I approach SEO. They taught me to look beyond surface-level metrics, identify patterns, and turn observations into actionable decisions.
+
+Today, I bring that analytical mindset together with web development and search optimization. My older Power BI, Excel, and web development repositories remain part of my technical journey.
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to SEO projects, freelance opportunities, junior SEO roles, and collaborations with businesses, developers, and SEO professionals.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naseersyedqadri/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/NaseerRanks)
+[![Threads](https://img.shields.io/badge/Threads-Follow-181717?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@nas_ranks)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nas_ranks/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:snpq96@gmail.com)
 
 <div align="center">
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+---
+
+### Where Search Meets Code.
+
+*Building better websites is good. Building discoverable websites is better.*
 
 </div>
-<div>
-<div align="left">
-  <h2 style="color: #4CAF50; font-family: 'Arial', sans-serif;">
-  <img alt="GIF" src="Trophy.gif" width="30px" style="list-style-type:none">My Various Certifications</h2>
-  </div>
-  
-  <div align="center" style="display: flex; justify-content: center; gap: 20px;">
-
-  <a href="Google Data Analytics Certificate - Coursera.jpg" target="_blank">
-  <img height="135px" src="Google Data Analytics Certificate - Coursera.jpg" alt="Google Data Analytics Certificate"/>
-  </a>
-  <a href="Excel Bootcamp Certificate.jpg" target="_blank">
-  <img height="125px" src="Excel Bootcamp Certificate.jpg" alt="Excel Bootcamp Certificate"/>
-  </a>
-  <a href="PowerBI Bootcamp Certificate.jpg" target="_blank">
-  <img height="125px" src="PowerBI Bootcamp Certificate.jpg" alt="PowerBI Bootcamp Certificate"/>
-  </a>
-   <a href="SQL Bootcamp Certificate.jpg" target="_blank">
-  <img height="125px" src="SQL Bootcamp Certificate.jpg" alt="SQL Bootcamp Certificate.jpg"/>
-  </a>
-  <a href="Google AI Essentials Certificate.jpg" target="_blank">
-  <img height="125px" src="Google AI Essentials Certificate.jpg" alt="Google AI Essentials Certificate.jpg"/>
-  </div>
-
-
-  <br>
-</div>
-
-
-### ⚡ Fun Facts
-
-- 🏏 Passionate about **Cricket**.
-- ♖ Strategic **Chess** Player.
-- 📚 Lifelong learner.
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nasdevfe&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nasdevfe&layout=compact&theme=radical)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nasdevfe&theme=radical)
-
-
-
-
-</div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-</div>
-<h3 align="center">💫 Every dataset tells a story, I'm just the storyteller 💫</h3>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-</div>
-<h5 align="center"><i>🔍🚀Transforming data into actionable insights, one dataset at a time. 📊💡</i></h5>
-
