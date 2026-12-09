@@ -40,7 +40,7 @@ A selection of my independent websites, agency work, and self-initiated portfoli
       <p><strong>Independent SEO Platform · Flagship Project</strong></p>
       <p>A directory of SEO tools and resources for digital marketers, website owners, and SEO practitioners. I use it to develop practical experience in site architecture, keyword mapping, on-page optimization, internal linking, and search performance analysis.</p>
       <p><code>Astro</code> <code>Tailwind CSS</code> <code>SEO</code></p>
-      <p><a href="https://seotoolsdirectory.in/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit SEO Tools Directory" /></a> <a href="https://github.com/Naseer-Syed-Qadri/seo-tools-directory">Repository</a></p>
+      <p><a href="https://seotoolsdirectory.in/"><img src="https://img.shields.io/badge/Live%20Site-Visit-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit SEO Tools Directory" /></a> </p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Plan and Pulse</h3>
